@@ -9,7 +9,7 @@
 </script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <title>1.6 · Permafrost</title>
+  <title>Permafrost</title>
   <meta name="description" content="Qué es el permafrost, dónde está, cómo se está calentando y por qué importa." />
   <link rel="icon" href="assets/renovacion/maqueta-f4-c01/assets/common/assets/img/favicon.svg" type="image/svg+xml" />
   <link rel="stylesheet" href="assets/renovacion/maqueta-f4-c01/assets/common/assets/css/jumalenin-core.css" />
@@ -19,6 +19,7 @@
   <link rel="stylesheet" href="assets/renovacion/maqueta-f4-c01/assets/sites/NHMA/public_html/assets/css/permafrost.css" />
 <link rel="stylesheet" href="assets/renovacion/maqueta-f4-c01/common-propuesta.css"><link rel="stylesheet" href="assets/renovacion/maqueta-f4-c01/nhma-propuesta.css"><link rel="stylesheet" href="assets/renovacion/maqueta-f4-c01/revision.css">
   <link rel="stylesheet" href="assets/css/nhma-pulsadores.css">
+  <link rel="stylesheet" href="assets/css/nhma-recorrido.css">
 </head>
 <body class="site-shell nhma-articulo permafrost-page">
   <a class="nhma-skip" href="#contenido">Saltar al contenido</a>
@@ -40,18 +41,27 @@
   </header>
   <main id="contenido" class="site-main permafrost-main">
     <div class="container">
-      <p class="permafrost-back"><a href="pagina1.html">← Indicadores del cambio climático</a></p>
-      <section class="revision">
-        <h1>¿Está cambiando el permafrost?</h1>
-        <p class="respuesta">Los sondeos en profundidad muestran que el permafrost se está calentando.</p><aside class="pf-stat"><b>Cifra clave</b><strong>+0,29 ± 0,12 °C</strong>Calentamiento medio observado en la red de sondeos, 2007–2016. <a href="https://www.nature.com/articles/s41467-018-08240-4">Biskaborn y colaboradores (2019)</a></aside>
+      <div class="evidencias-intro"><section class="revision">
+        <h1><span aria-hidden="true">🌍</span> ¿Está cambiando el permafrost?</h1>
+        <p class="respuesta">Los sondeos en profundidad muestran que el permafrost se está calentando.</p><aside class="pf-stat"><b>Cifra clave</b><strong>+0,29 ± 0,12 °C</strong>Calentamiento medio observado en la red de sondeos, 2007–2016. <a href="https://www.nature.com/articles/s41467-018-08240-4" target="_blank" rel="noopener">Biskaborn y colaboradores (2019)</a></aside>
         <p>El permafrost es terreno que permanece a 0 °C o menos durante al menos dos años consecutivos. Puede calentarse y seguir congelado. Cuando se funde el hielo que contiene, también puede cambiar el paisaje.</p>
         <details class="evidencia"><summary>Evidencia y límites</summary>
-        <p>Los investigadores midieron en profundidad, donde la oscilación de las estaciones apenas se percibe. El promedio resume los puntos de la red durante esa década. La evolución local depende de la profundidad y de las condiciones del terreno. <a href="https://www.nature.com/articles/s41467-018-08240-4">Estudio global de 2019</a>.</p>
-        <p>En las montañas europeas también se han comparado registros a distintas profundidades hasta 2022. <a href="https://www.nature.com/articles/s41467-024-54831-9">Estudio regional de 2024</a>.</p></details>
+        <p>Los investigadores midieron en profundidad, donde la oscilación de las estaciones apenas se percibe. El promedio resume los puntos de la red durante esa década. La evolución local depende de la profundidad y de las condiciones del terreno. <a href="https://www.nature.com/articles/s41467-018-08240-4" target="_blank" rel="noopener">Estudio global de 2019</a>.</p>
+        <p>En las montañas europeas también se han comparado registros a distintas profundidades hasta 2022. <a href="https://www.nature.com/articles/s41467-024-54831-9" target="_blank" rel="noopener">Estudio regional de 2024</a>.</p></details>
       </section>
+    <nav class="evidencias-indice" aria-labelledby="indice-contenido">
+      <h2 id="indice-contenido">Índice de contenido</h2>
+      <ol>
+        <li><a href="#deshielo-title">La retroalimentación del deshielo</a></li>
+        <li><a href="#distribucion">¿Dónde se encuentra?</a></li>
+        <li><a href="#carbono">El carbono que guarda el terreno</a></li>
+        <li><a href="#escenarios">Una superficie, dos escenarios</a></li>
+        <li><a href="#explorar">Explorar el permafrost</a></li>
+      </ol>
+    </nav></div>
       <div class="permafrost-grid">
         <section id="deshielo" class="card" aria-labelledby="deshielo-title">
-        <h2 id="deshielo-title">La retroalimentación del deshielo</h2>
+        <h2 id="deshielo-title">1. La retroalimentación del deshielo</h2>
         <figure class="diagram">
           <div class="frame">
           <svg viewBox="0 0 640 300" role="img" aria-label="Esquema del deshielo del permafrost: el calor del verano penetra en la capa activa, el hielo del suelo se funde, el terreno se hunde formando un lago de termokarst y se liberan burbujas de dióxido de carbono y metano">
@@ -120,30 +130,31 @@
         </div>
         <p class="src">Potencial de calentamiento del metano: NSIDC, citando a la EPA de EE. UU. Proyecciones de pérdida de superficie: IPCC SROCC (2019).</p>
       </section>
-        <section class="card"><h2>¿Dónde se encuentra?</h2><p>Hay permafrost en regiones árticas, subárticas y de alta montaña. Dentro de una misma región, puede aparecer de forma continua o en zonas aisladas.</p><figure><a href="https://doi.org/10.1016/j.earscirev.2019.04.023"><img class="pf-drawing" src="assets/img/obu-magt.png" alt="Abrir el estudio de Obu. Mapa circumpolar de temperatura del terreno con leyenda en grados Celsius."></a><figcaption>Temperatura media anual modelizada del terreno (MAGT, °C), 2000–2016. Obu et al., 2019 · CC BY-NC-ND 4.0 · <a href="assets/img/obu-magt.png">Ampliar imagen</a></figcaption></figure><p>Para 2000–2016, un modelo del hemisferio norte estimó <strong>20,8 millones de km²</strong> de región con presencia de permafrost. Dentro de ella, estimó <strong>13,9 millones de km²</strong> de terreno con permafrost.</p><p><a href="https://doi.org/10.1016/j.earscirev.2019.04.023">Obu y colaboradores, mapa de 2019</a></p></section>
-        <section class="card"><h2>El carbono que guarda el terreno</h2><p class="big">1.460–1.600 Gt C</p><p>Estimación del IPCC para el carbono orgánico de los suelos de la región circumpolar septentrional de permafrost, incluidos depósitos superficiales y profundos. Una gigatonelada de carbono equivale a mil millones de toneladas de carbono.</p><p>El IPCC comparó esta reserva en 2019 con casi dos veces el carbono de la atmósfera. La fracción que puede liberarse depende del deshielo y de la descomposición de la materia orgánica.</p>
-<h3>Cómo se refuerza el calentamiento</h3><ol class="flow" id="ciclo"><li><span class="ciclo-icono" aria-hidden="true">🌡️</span> El terreno absorbe calor y aumenta su temperatura.</li><li><span class="ciclo-icono" aria-hidden="true">🧊</span> Al descongelarse el terreno queda materia orgánica disponible.</li><li><span class="ciclo-icono" aria-hidden="true">🦠</span> Los microorganismos descomponen materia orgánica y liberan CO₂. Donde escasea el oxígeno también puede formarse metano.</li><li><span class="ciclo-icono" aria-hidden="true">🌍</span> Los gases que llegan a la atmósfera contribuyen a un calentamiento adicional.</li></ol><p>↺ El calentamiento adicional vuelve a influir en el terreno.</p><button id="paso" hidden type="button" aria-controls="ciclo">Recorrer el ciclo</button> <span id="estado-ciclo" aria-live="polite"></span><p><a href="https://www.ipcc.ch/srocc/chapter/chapter-3-2/">IPCC · Regiones polares, capítulo 3</a></p></section>
-        <section class="card"><h2>Una superficie, dos escenarios</h2><p>Reducción proyectada de la superficie de permafrost cercano a la superficie hacia 2100 respecto a 1986–2005.</p><figure><a href="https://www.ipcc.ch/site/assets/uploads/2019/12/3_SROCC_COP25_Section_B_PolarRegions_SLR.pdf#page=13"><img class="pf-drawing" src="assets/img/ipcc-permafrost-p13.png" alt="Abrir página 13 del PDF del IPCC. Curvas de cambio de superficie y bandas de incertidumbre."></a><figcaption>IPCC, Special Report on the Ocean and Cryosphere in a Changing Climate, presentación COP25, regiones polares, p. 13 · <a href="assets/img/ipcc-permafrost-p13.png">Ampliar imagen</a></figcaption></figure><p>La curva azul indica una pérdida del 24 % (±16 puntos porcentuales) bajo RCP2.6. La roja indica un 69 % (±20 puntos) bajo RCP8.5. Las bandas muestran la dispersión de las proyecciones.</p><a href="https://www.ipcc.ch/site/assets/uploads/2019/12/3_SROCC_COP25_Section_B_PolarRegions_SLR.pdf#page=13">IPCC · Proyecciones SROCC, página 13 del PDF</a></section>
+        <section class="card"><h2 id="distribucion">2. ¿Dónde se encuentra?</h2><p>Hay permafrost en regiones árticas, subárticas y de alta montaña. Dentro de una misma región, puede aparecer de forma continua o en zonas aisladas.</p><figure><a href="https://doi.org/10.1016/j.earscirev.2019.04.023" target="_blank" rel="noopener"><img class="pf-drawing" src="assets/img/obu-magt.png" alt="Abrir el estudio de Obu. Mapa circumpolar de temperatura del terreno con leyenda en grados Celsius."></a><figcaption>Temperatura media anual modelizada del terreno (MAGT, °C), 2000–2016. Obu et al., 2019 · CC BY-NC-ND 4.0 · <a href="assets/img/obu-magt.png" target="_blank" rel="noopener">Ampliar imagen</a></figcaption></figure><p>Para 2000–2016, un modelo del hemisferio norte estimó <strong>20,8 millones de km²</strong> de región con presencia de permafrost. Dentro de ella, estimó <strong>13,9 millones de km²</strong> de terreno con permafrost.</p><p><a href="https://doi.org/10.1016/j.earscirev.2019.04.023" target="_blank" rel="noopener">Obu y colaboradores, mapa de 2019</a></p></section>
+        <section class="card"><h2 id="carbono">3. El carbono que guarda el terreno</h2><p class="big">1.460–1.600 Gt C</p><p>Estimación del IPCC para el carbono orgánico de los suelos de la región circumpolar septentrional de permafrost, incluidos depósitos superficiales y profundos. Una gigatonelada de carbono equivale a mil millones de toneladas de carbono.</p><p>El IPCC comparó esta reserva en 2019 con casi dos veces el carbono de la atmósfera. La fracción que puede liberarse depende del deshielo y de la descomposición de la materia orgánica.</p>
+<h3>Cómo se refuerza el calentamiento</h3><ol class="flow" id="ciclo"><li><span class="ciclo-icono" aria-hidden="true">🌡️</span> El terreno absorbe calor y aumenta su temperatura.</li><li><span class="ciclo-icono" aria-hidden="true">🧊</span> Al descongelarse el terreno queda materia orgánica disponible.</li><li><span class="ciclo-icono" aria-hidden="true">🦠</span> Los microorganismos descomponen materia orgánica y liberan CO₂. Donde escasea el oxígeno también puede formarse metano.</li><li><span class="ciclo-icono" aria-hidden="true">🌍</span> Los gases que llegan a la atmósfera contribuyen a un calentamiento adicional.</li></ol><p>↺ El calentamiento adicional vuelve a influir en el terreno.</p><button id="paso" hidden type="button" aria-controls="ciclo">Recorrer el ciclo</button> <span id="estado-ciclo" aria-live="polite"></span><p><a href="https://www.ipcc.ch/srocc/chapter/chapter-3-2/" target="_blank" rel="noopener">IPCC · Regiones polares, capítulo 3</a></p></section>
+        <section class="card"><h2 id="escenarios">4. Una superficie, dos escenarios</h2><p>Reducción proyectada de la superficie de permafrost cercano a la superficie hacia 2100 respecto a 1986–2005.</p><figure><a href="https://www.ipcc.ch/site/assets/uploads/2019/12/3_SROCC_COP25_Section_B_PolarRegions_SLR.pdf#page=13" target="_blank" rel="noopener"><img class="pf-drawing" src="assets/img/ipcc-permafrost-p13.png" alt="Abrir página 13 del PDF del IPCC. Curvas de cambio de superficie y bandas de incertidumbre."></a><figcaption>IPCC, Special Report on the Ocean and Cryosphere in a Changing Climate, presentación COP25, regiones polares, p. 13 · <a href="assets/img/ipcc-permafrost-p13.png" target="_blank" rel="noopener">Ampliar imagen</a></figcaption></figure><p>La curva azul indica una pérdida del 24 % (±16 puntos porcentuales) bajo RCP2.6. La roja indica un 69 % (±20 puntos) bajo RCP8.5. Las bandas muestran la dispersión de las proyecciones.</p><a href="https://www.ipcc.ch/site/assets/uploads/2019/12/3_SROCC_COP25_Section_B_PolarRegions_SLR.pdf#page=13" target="_blank" rel="noopener">IPCC · Proyecciones SROCC, página 13 del PDF</a></section>
       </div>
       <section class="card permafrost-faq">
-        <h2>Explorar el permafrost</h2>
-        <figure class="pf-awi"><b>AWI · Permafrost_CCI</b><p>Permafrost Ground Temperature<br>　↳ 2 m depth<br>　　 ↳ <strong>Timeseries (T2m)</strong></p><figcaption>Guía de capas del visor para consultar la temperatura a dos metros.</figcaption></figure><a href="https://portal.o2a-data.de/viewers/58732619-de19-42cc-8145-cb118e4ce3de">Abrir el visor Permafrost_CCI de AWI</a><ul><li><a href="https://www.awi.de/en/science/geosciences/permafrost-research/data.html">Localizar mapas y datos de sondeos en el directorio de AWI</a>.</li>
-        <li><a href="https://arctic.noaa.gov/report-card/">Consultar los informes anuales del Ártico de NOAA</a>.</li>
-        <li><a href="https://spaceplace.nasa.gov/permafrost/sp/">Leer la introducción ilustrada de NASA en español</a>.</li></ul>
+        <h2 id="explorar">5. Explorar el permafrost</h2>
+        <figure class="pf-awi"><b>AWI · Permafrost_CCI</b><p>Permafrost Ground Temperature<br>　↳ 2 m depth<br>　　 ↳ <strong>Timeseries (T2m)</strong></p><figcaption>Guía de capas del visor para consultar la temperatura a dos metros.</figcaption></figure><a href="https://portal.o2a-data.de/viewers/58732619-de19-42cc-8145-cb118e4ce3de" target="_blank" rel="noopener">Abrir el visor Permafrost_CCI de AWI</a><ul><li><a href="https://www.awi.de/en/science/geosciences/permafrost-research/data.html" target="_blank" rel="noopener">Localizar mapas y datos de sondeos en el directorio de AWI</a>.</li>
+        <li><a href="https://arctic.noaa.gov/report-card/" target="_blank" rel="noopener">Consultar los informes anuales del Ártico de NOAA</a>.</li>
+        <li><a href="https://ciencia.nasa.gov/ciencias-terrestres/el-deshielo-del-permafrost-podria-filtrar-microbios-y-productos-quimicos-al-medio-ambiente/" target="_blank" rel="noopener">Leer el artículo de NASA Ciencia sobre el deshielo del permafrost</a>.</li></ul>
       </section>
-      <nav aria-label="Continuar explorando las evidencias">
-        <h2>Continúa explorando</h2>
-        <p><a href="pagina1.html">← Volver a «¿Está cambiando?»</a></p>
-        <p><a href="pagina35.html">Siguiente: cómo influye el metano en el clima →</a></p>
-      </nav>
+      <nav class="nhma-recorrido" aria-labelledby="continua-explorando">
+      <h2 id="continua-explorando">Continúa explorando</h2>
+      <ul>
+        <li><a href="pagina15.html">Anterior: Concentración de CO₂</a></li>
+        <li><a href="pagina1.html">Volver a «¿Está cambiando?»</a></li>
+      </ul>
+    </nav>
     </div>
   </main>
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <p>No hay marcha atrás · Clima y evidencias · Jumalenin</p>
-      <p><a href="https://home.jumalenin.com/">Volver a Jumalenin</a></p>
-    </div>
-  </footer>
+  <footer class="site-footer"><div class="container footer-inner">
+    <p>Proyecto: No Hay Marcha Atrás · <span class="footer-author">Autor: GMIM</span> · Licencia <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license noopener" target="_blank">CC BY 4.0</a></p>
+    <p>Contacto: <a href="mailto:info@jumalenin.com">info@jumalenin.com</a></p>
+    <p><a href="https://home.jumalenin.com/">Volver a Jumalenin</a></p>
+  </div></footer>
 <script src="assets/js/permafrost-ciclo.js" defer></script>
 </body>
 </html>
