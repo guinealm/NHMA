@@ -9,8 +9,8 @@
 </script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>2.1 Meteorología extrema — ¿Hace daño?</title>
-  <meta name="description" content="Evidencias de meteorología extrema en un clima que cambia: olas de calor, sequías, lluvias intensas e incendios. Gráficos y fuentes técnicas." />
+  <title>Meteorología extrema — ¿Hace daño?</title>
+  <meta name="description" content="Cómo se miden las olas de calor, las sequías, las lluvias extremas y las tormentas." />
   <link rel="icon" href="assets/renovacion/maqueta-f4-c03/assets/common/assets/img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/renovacion/maqueta-f4-c03/assets/common/assets/css/jumalenin-core.css">
   <link rel="stylesheet" href="assets/renovacion/maqueta-f4-c03/assets/common/assets/css/jumalenin-layout.css">
@@ -20,6 +20,19 @@
   <link rel="stylesheet" href="assets/renovacion/maqueta-f4-c03/assets/sites/NHMA/public_html/assets/css/nhma-impactos.css">
 <link rel="stylesheet" href="assets/renovacion/maqueta-f4-c03/common-propuesta.css"><link rel="stylesheet" href="assets/renovacion/maqueta-f4-c03/nhma-propuesta.css"><link rel="stylesheet" href="assets/renovacion/maqueta-f4-c03/revision.css">
   <link rel="stylesheet" href="assets/css/nhma-pulsadores.css">
+  <link rel="stylesheet" href="assets/css/nhma-recorrido.css">
+  <style>
+    #que-medir .extremo-titulo {
+      display: inline-block;
+      margin: 0 0 .5rem;
+      padding: .35em .65em;
+      border: 2px solid currentColor;
+      border-radius: .4rem;
+      color: var(--jm-primary, #204c46);
+      font-size: clamp(1.25rem, 2vw, 1.5rem);
+      line-height: 1.25;
+    }
+  </style>
 </head>
 <body class="site-shell nhma-articulo impacto-page">
   <a class="nhma-skip" href="#contenido">Saltar al contenido</a>
@@ -30,32 +43,36 @@
 
 
 
-  <main id="contenido" class="site-main impacto-main"><div class="container"><section class="revision" aria-labelledby="revision-title"><p class="eyebrow">Hace daño · Propuesta para revisión</p><h1 id="revision-title">¿Están cambiando los extremos meteorológicos?</h1><p class="respuesta">El calor extremo se ha hecho más frecuente e intenso en la mayoría de las regiones terrestres desde los años cincuenta. El comportamiento de otros extremos requiere distinguir región y fenómeno.</p><p>Observar una tendencia no equivale a atribuir un episodio concreto. Una lluvia intensa tampoco determina por sí sola una inundación: intervienen la cuenca, el suelo y la ocupación del territorio.</p><details class="evidencia" open><summary>Evidencia y límites</summary><p>IPCC WGI, A.3.1: la tendencia del calor extremo es prácticamente segura y la influencia humana es su principal motor con confianza alta. Para un episodio hacen falta análisis de atribución propios, con definición del evento, comparación contrafactual e incertidumbre.</p><ul><li><a href="https://www.ipcc.ch/report/ar6/wg1/chapter/summary-for-policymakers/" target="_blank" rel="noopener noreferrer">S01 · IPCC WGI · SPM A.3.1 · 2021</a></li><li><a href="https://drought.emergency.copernicus.eu/data/factsheets/factsheet_spei.pdf" target="_blank" rel="noopener noreferrer">S12 · Copernicus EDO/GDO · ficha SPEI · límites</a></li><li><a href="https://drought.emergency.copernicus.eu/data/factsheets/factsheet_spi.pdf" target="_blank" rel="noopener noreferrer">S13 · Copernicus EDO/GDO · ficha SPI · límites</a></li></ul><p class="periodo">Tendencia desde la década de 1950; evaluación publicada en 2021. Los visores inferiores son recursos dinámicos con periodos propios.</p><p>IPCC directo bloqueado (403); pasaje oficial indexado leído. Las dos URL de extremos del explorador cargan en realidad anomalía térmica media: no acreditan calor extremo ni precipitación intensa. Se conservan con advertencia hasta seleccionar sustitutos verificados.</p><p class="periodo">Consulta: 12/11/2026 · Revisión efectiva: 12/11/2026 · Codex · v0.1 propuesta.</p></details><p class="revision-note">Revisión de las afirmaciones principales; no certifica todo el material heredado. Fechas de 2025 inferiores: edición histórica, no revisión actual.  · .</p></section>
-      <div class="breadcrumb">⟵ <a href="index.html">Inicio</a> / <a href="pagina2.html">2. ¿Hace daño?</a> / 2.1 Meteorología extrema</div>
-      <h2>2.1 Meteorología extrema</h2>
-      <nav class="impacto-subnav" aria-label="Subsecciones de la página 2">
-        <a href="pagina21.html" aria-current="page">2.1 Meteorología extrema</a>
-        <a href="pagina22.html">2.2 Incendios forestales</a>
-        <a href="pagina23.html">2.3 Salud</a>
-        <a href="pagina24.html">2.4 Impacto económico</a>
-        <a href="pagina25.html">2.5 Impacto social y generacional</a>
-      </nav>
-    <p class="lead">Esta página reúne recursos sobre <strong>fenómenos meteorológicos extremos</strong> que ya están afectando a personas, economía y ecosistemas. La selección prioriza series largas y cobertura global/regional. Donde no sea posible, se incluyen <em>proxies</em> o referencias.</p>
+  <main id="contenido" class="site-main impacto-main"><div class="container"><div class="evidencias-intro"><section class="revision" aria-labelledby="revision-title"><p class="eyebrow">¿Hace daño?</p><h1 id="revision-title"><span aria-hidden="true">⛈️</span> ¿Están cambiando los extremos meteorológicos?</h1><p class="respuesta">El calor extremo se ha hecho más frecuente e intenso en la mayoría de las regiones terrestres desde los años cincuenta. El comportamiento de otros extremos requiere distinguir región y fenómeno.</p><p>Observar una tendencia no equivale a atribuir un episodio concreto. Una lluvia intensa tampoco determina por sí sola una inundación: intervienen la cuenca, el suelo y la ocupación del territorio.</p><details class="evidencia"><summary>Evidencia y límites</summary><p>IPCC WGI, A.3.1: la tendencia del calor extremo es prácticamente segura y la influencia humana es su principal motor con confianza alta. Para un episodio hacen falta análisis de atribución propios, con definición del evento, comparación contrafactual e incertidumbre.</p><ul><li><a href="https://www.ipcc.ch/report/ar6/wg1/chapter/summary-for-policymakers/" target="_blank" rel="noopener noreferrer">S01 · IPCC WGI · SPM A.3.1 · 2021</a></li><li><a href="https://drought.emergency.copernicus.eu/data/factsheets/factsheet_spei.pdf" target="_blank" rel="noopener noreferrer">S12 · Copernicus EDO/GDO · ficha SPEI · límites</a></li><li><a href="https://drought.emergency.copernicus.eu/data/factsheets/factsheet_spi.pdf" target="_blank" rel="noopener noreferrer">S13 · Copernicus EDO/GDO · ficha SPI · límites</a></li></ul><p class="periodo">Tendencia desde la década de 1950; evaluación publicada en 2021.</p></details></section>
+    <nav class="evidencias-indice" aria-labelledby="indice-contenido">
+      <h2 id="indice-contenido">Índice de contenido</h2>
+      <ul>
+        <li><a href="#que-medir">¿Qué medimos?</a></li>
+        <li><a href="#graficos">Gráficos (interactivos)</a></li>
+        <li><a href="#lectura-rapida">Lectura rápida</a></li>
+        <li><a href="#fuentes">Fuentes técnicas</a></li>
+      </ul>
+    </nav></div>
+    <p class="lead">Esta página reúne recursos sobre <strong>fenómenos meteorológicos extremos</strong> que ya están afectando a personas, economía y ecosistemas.</p>
 
     <section id="que-medir">
       <h2>¿Qué medimos?</h2>
       <div class="grid">
         <div class="card">
-          <p><span class="pill">Olas de calor</span> Duración, frecuencia e intensidad; días con T<sub>máx</sub> por encima de umbrales locales (p.ej., 35 °C).</p>
+          <h3 class="extremo-titulo">Olas de calor</h3>
+          <p>Duración, frecuencia e intensidad; días con T<sub>máx</sub> por encima de umbrales locales (p.ej., 35 °C).</p>
         </div>
         <div class="card">
-          <p><span class="pill">Sequía</span> SPI caracteriza precipitación; SPEI añade demanda evaporativa mediante balance climático. La humedad del suelo requiere su propio indicador y la sequía su tipo y escala temporal.</p>
+          <h3 class="extremo-titulo">Sequía</h3>
+          <p>SPI caracteriza precipitación; SPEI añade demanda evaporativa mediante balance climático. La humedad del suelo requiere su propio indicador y la sequía su tipo y escala temporal.</p>
         </div>
         <div class="card">
-          <p><span class="pill">Lluvias extremas</span> Precipitación diaria/intensa (p99, p99.9) y eventos de inundación asociados.</p>
+          <h3 class="extremo-titulo">Lluvias extremas</h3>
+          <p>Precipitación diaria/intensa (p99, p99.9) y eventos de inundación asociados.</p>
         </div>
         <div class="card">
-          <p><span class="pill">Tormentas</span> Energía ciclónica acumulada (ACE) y conteos regionales donde estén disponibles.</p>
+          <h3 class="extremo-titulo">Tormentas</h3>
+          <p>Energía ciclónica acumulada (ACE) y conteos regionales donde estén disponibles.</p>
         </div>
       </div>
       <p class="note">Nota: Los extremos se definen frente a climatologías locales. Evitamos mezclar estaciones y regiones sin normalizar.</p>
@@ -83,16 +100,7 @@
           <figcaption>Anomalía global de precipitación — no es una medida de sequía local ni de humedad del suelo. Procedencia ERA5 heredada pendiente de cotejo de esta URL. <a href="https://ourworldindata.org/grapher/global-precipitation-anomaly" target="_blank" rel="noopener">Ficha del gráfico</a>.</figcaption>
         </figure>
 
-        <!-- 3) LLUVIAS EXTREMAS -->
-        <figure class="card">
-          <div class="graficos-iframe"><iframe title="OWID – Heavy precipitation (World)" loading="lazy"  allow="web-share; clipboard-write"
-            src="https://ourworldindata.org/explorers/climate-change?tab=chart&amp;facet=none&amp;Metric=Heavy+precipitation&amp;country=~OWID_WRL&amp;hideControls=false">
-          </iframe></div><p class="alternativa">INCIDENCIA COMPROBADA: el 12/11/2026 esta URL carga anomalía media de temperatura (HadCRUT5), aunque el parámetro solicita extremos. No representa el indicador anunciado. Recurso conservado para comparación; sustitución pendiente. <a href="https://ourworldindata.org/explorers/climate-change?tab=chart&amp;facet=none&amp;Metric=Heavy+precipitation&amp;country=~OWID_WRL&amp;hideControls=false" target="_blank" rel="noopener noreferrer">Abrir el recurso en su proveedor</a></p>
-          <p class="graficos-actions"><a class="btn btn-secondary" href="https://ourworldindata.org/explorers/climate-change?tab=chart&amp;facet=none&amp;Metric=Heavy+precipitation&amp;country=~OWID_WRL&amp;hideControls=false" target="_blank" rel="noopener">Abrir gráfico</a></p>
-          <figcaption>Explorador con parámetro de lluvia intensa — comprobar indicador, unidad y umbral efectivos; los percentiles p99/p99.9 no están acreditados por esta URL. <a href="https://ourworldindata.org/explorers/climate-change" target="_blank" rel="noopener">Fuente: OWID</a>.</figcaption>
-        </figure>
-
-        <!-- 4) TORMENTAS / CICLONES -->
+        <!-- 3) TORMENTAS / CICLONES -->
         <figure class="card">
           <div class="graficos-iframe"><iframe title="OWID – Accumulated Cyclone Energy (North Atlantic)" loading="lazy"  allow="web-share; clipboard-write"
             src="https://ourworldindata.org/grapher/ace-north-atlantic-hurricanes?tab=chart">
@@ -106,30 +114,36 @@
     </section>
 
     <section id="lectura-rapida">
-      <h2>Lectura rápida (puntos clave para la sección 2)</h2>
+      <h2>Lectura rápida</h2>
       <ul>
         <li>El calor extremo tiene una tendencia ampliamente evaluada; no se extiende automáticamente esa conclusión a todos los tipos de sequía, inundación o tormenta.</li>
         <li>El contexto local importa: los umbrales meteorológicos se definen frente a una climatología; exposición y vulnerabilidad condicionan el riesgo de daño, no el percentil meteorológico.</li>
-        <li>Para el <a href="pagina24.html">bloque 2.4 Impacto económico</a> se conectan estos indicadores con impactos monetizados.</li>
+        <li>Para el <a href="pagina24.html">apartado de impacto económico</a> se conectan estos indicadores con impactos monetizados.</li>
       </ul>
     </section>
 
     <section id="fuentes" class="sources">
-      <h2>Fuentes técnicas (para anclar los gráficos definitivos)</h2>
+      <h2>Fuentes técnicas</h2>
       <ul>
-        <li>Copernicus Climate Change Service (C3S) – <em>European State of the Climate</em> / <em>Global Climate Highlights</em>.</li>
-        <li>EEA (Agencia Europea de Medio Ambiente) – indicadores de extremos y eventos.</li>
-        <li>Our World in Data – <em>Climate Change Explorer</em> y gráficas específicas (heat extremes, heavy precipitation, ACE).</li>
-        <li>NOAA / WMO – series globales y resúmenes de temporada (huracanes, olas de calor).</li>
+        <li>Copernicus Climate Change Service (C3S) – <a href="https://climate.copernicus.eu/esotc" target="_blank" rel="noopener">European State of the Climate</a> / <a href="https://climate.copernicus.eu/global-climate-highlights-2025" target="_blank" rel="noopener">Global Climate Highlights 2025</a>.</li>
+        <li>Our World in Data – <a href="https://ourworldindata.org/grapher/climate-change" target="_blank" rel="noopener">Explorador de impactos del cambio climático</a>.</li>
+        <li>NOAA – <a href="https://www.nhc.noaa.gov/data/" target="_blank" rel="noopener">Archivo de datos e informes sobre ciclones tropicales</a> · OMM – <a href="https://public.wmo.int/publication-series/state-of-global-climate/state-of-global-climate-2025" target="_blank" rel="noopener">Estado del clima mundial en 2025</a>.</li>
       </ul>
-      <p class="note">En la versión final, enlaza cada gráfico a su fuente exacta (dataset, código y metodología) y anota el período de referencia (p. ej., 1991–2020) y el último año disponible.</p>
     </section>
+    <nav class="nhma-recorrido" aria-labelledby="continua-explorando">
+      <h2 id="continua-explorando">Continúa explorando</h2>
+      <ul>
+        <li><a href="pagina2.html">Volver a «¿Hace daño?»</a></li>
+        <li><a href="pagina22.html">Siguiente: <strong>«Incendios forestales»</strong></a></li>
+      </ul>
+    </nav>
   </div></main>
 
-  <div class="container impacto-update">
-      Actualizado: <time datetime="2025-09-15">15·09·2025</time> · Responsable de la sección: <span class="note">(añadir)</span>
-  </div>
-  <footer class="site-footer"><div class="container footer-inner"><p>No hay marcha atrás · Clima e impactos · Jumalenin</p><p><a href="https://home.jumalenin.com/">Volver a Jumalenin</a></p></div></footer>
+  <footer class="site-footer"><div class="container footer-inner">
+    <p>Proyecto: No Hay Marcha Atrás · <span class="footer-author">Autor: GMIM</span> · Licencia <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license noopener" target="_blank">CC BY 4.0</a></p>
+    <p>Contacto: <a href="mailto:info@jumalenin.com">info@jumalenin.com</a></p>
+    <p><a href="https://home.jumalenin.com/">Volver a Jumalenin</a></p>
+  </div></footer>
 
 </body>
 </html>

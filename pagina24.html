@@ -9,7 +9,7 @@
 </script>
   <meta charset="utf-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
-  <title>2.4 · Impacto Económico — Cambio climático</title>
+  <title>Impacto Económico — Cambio climático</title>
   <meta name="description" content="Costes y pérdidas económicas asociadas a eventos meteorológicos y climáticos extremos. Gráficos interactivos de EEA, Eurostat y Our World in Data." />
   <link rel="icon" href="assets/renovacion/maqueta-f4-c03/assets/common/assets/img/favicon.svg" type="image/svg+xml">
   <link rel="stylesheet" href="assets/renovacion/maqueta-f4-c03/assets/common/assets/css/jumalenin-core.css">
@@ -20,6 +20,7 @@
   <link rel="stylesheet" href="assets/renovacion/maqueta-f4-c03/assets/sites/NHMA/public_html/assets/css/nhma-impactos.css">
 <link rel="stylesheet" href="assets/renovacion/maqueta-f4-c03/common-propuesta.css"><link rel="stylesheet" href="assets/renovacion/maqueta-f4-c03/nhma-propuesta.css"><link rel="stylesheet" href="assets/renovacion/maqueta-f4-c03/revision.css">
   <link rel="stylesheet" href="assets/css/nhma-pulsadores.css">
+  <link rel="stylesheet" href="assets/css/nhma-recorrido.css">
 </head>
 <body class="site-shell nhma-articulo impacto-page impacto-economia">
   <a class="nhma-skip" href="#contenido">Saltar al contenido</a>
@@ -30,17 +31,24 @@
 
 
 
-  <main id="contenido" class="site-main impacto-main"><div class="container"><section class="revision" aria-labelledby="revision-title"><p class="eyebrow">Hace daño · Propuesta para revisión</p><h1 id="revision-title">¿Qué pérdidas económicas recogen estas estadísticas?</h1><p class="respuesta">Las bases de desastres estiman pérdidas por eventos registrados. No miden automáticamente el coste causado por el cambio climático humano ni todos sus efectos económicos.</p><p>Antes de comparar hay que fijar moneda, año de precios, territorio, periodo y cobertura. Ajustar inflación no corrige por sí solo el crecimiento de los bienes expuestos. Las pérdidas aseguradas son una parte de las totales.</p><details class="evidencia" open><summary>Evidencia y límites</summary><p>La EEA estima 822.000 millones de euros de pérdidas de activos en la UE-27 durante 1980–2024, a precios de 2024. Su metodología ajusta inflación con el deflactor implícito del PIB y usa estimaciones RiskLayer CATDAT. El gráfico mundial OWID/EM-DAT declara dólares corrientes: no es una serie de euros constantes comparable directamente.</p><ul><li><a href="https://www.eea.europa.eu/en/analysis/indicators/economic-losses-from-climate-related" target="_blank" rel="noopener noreferrer">S08 · EEA · indicador, Definition y Methodology</a></li><li><a href="https://ourworldindata.org/grapher/economic-damage-from-natural-disasters" target="_blank" rel="noopener noreferrer">S09 · OWID/EM-DAT · metadatos de daños económicos</a></li></ul><p class="periodo">EEA: datos 1980–2024, precios 2024; versión consultada 12/11/2026, fecha editorial exacta no fijada. OWID: rango declarado 1900–2026, actualización 21/10/2026; 2026 no se trata como año completo.</p><p>La URL Tableau heredada y la descarga 1980–2023 se conservan como recursos de otra versión, no como prueba de la cifra nueva. Subregistro, revisiones y cobertura de daños limitan las comparaciones.</p><p class="periodo">Consulta: 12/11/2026 · Revisión efectiva: 12/11/2026 · Codex · v0.1 propuesta.</p></details><p class="revision-note">Revisión de las afirmaciones principales; no certifica todo el material heredado. Fechas de 2025 inferiores: edición histórica, no revisión actual.  · .</p></section>
+  <main id="contenido" class="site-main impacto-main"><div class="container"><div class="evidencias-intro"><section class="revision" aria-labelledby="revision-title"><p class="eyebrow">¿Hace daño?</p><h1 id="revision-title"><span aria-hidden="true">📊</span> ¿Qué pérdidas económicas recogen estas estadísticas?</h1><p class="respuesta">Las bases de desastres estiman pérdidas por eventos registrados. No miden automáticamente el coste causado por el cambio climático humano ni todos sus efectos económicos.</p><p>Antes de comparar hay que fijar moneda, año de precios, territorio, periodo y cobertura. Ajustar inflación no corrige por sí solo el crecimiento de los bienes expuestos. Las pérdidas aseguradas son una parte de las totales.</p><details class="evidencia"><summary>Evidencia y límites</summary><p>La EEA estima 822.000 millones de euros de pérdidas de activos en la UE-27 durante 1980–2024, a precios de 2024. Su metodología ajusta inflación con el deflactor implícito del PIB y usa estimaciones RiskLayer CATDAT. El gráfico mundial OWID/EM-DAT declara dólares corrientes: no es una serie de euros constantes comparable directamente.</p><ul><li><a href="https://www.eea.europa.eu/en/analysis/indicators/economic-losses-from-climate-related" target="_blank" rel="noopener noreferrer">S08 · EEA · indicador, Definition y Methodology</a></li><li><a href="https://ourworldindata.org/grapher/economic-damage-from-natural-disasters" target="_blank" rel="noopener noreferrer">S09 · OWID/EM-DAT · metadatos de daños económicos</a></li></ul><p class="periodo">EEA: datos 1980–2024, precios 2024; versión consultada 12/11/2026, fecha editorial exacta no fijada. OWID: rango declarado 1900–2026, actualización 21/10/2026; 2026 no se trata como año completo.</p><p>La ficha de descarga de la EEA recoge el periodo 1980–2024. Subregistro, revisiones y cobertura de daños limitan las comparaciones.</p></details></section>
+    <nav class="evidencias-indice" aria-labelledby="indice-contenido">
+      <h2 id="indice-contenido">Índice de contenido</h2>
+      <ul>
+        <li><a href="#europa">Pérdidas económicas en Europa</a></li>
+        <li><a href="#mundo">Daños por tipo de desastre</a></li>
+        <li><a href="#pib">Daños como porcentaje del PIB</a></li>
+        <li><a href="#lectura">Cómo leer estos gráficos</a></li>
+        <li><a href="#fuentes">Fuentes</a></li>
+      </ul>
+    </nav></div>
     <section class="graficos-hero impacto-hero">
-      <div class="impacto-hero-nav">
-        <a href="index.html" title="Inicio">← Inicio</a>
-        <a href="pagina2.html" title="Sección 2: ¿Hace daño?">Sección 2: ¿Hace daño?</a>
-      </div>
-      <h2>2.4 · Impacto Económico</h2>
-      <p class="muted small">Costes y pérdidas económicas asociados a extremos meteorológicos y climáticos. Página con gráficos interactivos (EEA, OWID). <span class="pill">Actualizado: 15·09·2025</span></p>
+
+      <h2>Impacto Económico</h2>
+      <p class="muted small">Costes y pérdidas económicas asociados a extremos meteorológicos y climáticos. Página con gráficos interactivos (EEA, OWID). </p>
     </section>
     <section class="card">
-      <div class="impacto-card-heading"><h2>Pérdidas económicas en Europa (EEA)</h2></div>
+      <div class="impacto-card-heading"><h2 id="europa">Pérdidas económicas en Europa (EEA)</h2></div>
       <div class="impacto-card-body">
         <p>El indicador de la Agencia Europea de Medio Ambiente presenta las pérdidas económicas por fenómenos meteorológicos y climáticos extremos en Europa, con gráficos por año, país y tipo de fenómeno.</p>
         <p><a href="https://www.eea.europa.eu/en/analysis/indicators/economic-losses-from-climate-related" target="_blank" rel="noopener noreferrer">Consultar el indicador oficial y los gráficos de la EEA</a></p>
@@ -50,7 +58,7 @@
 
     <div class="grid impacto-economic-grid">
       <section class="card">
-        <div class="impacto-card-heading"><h2>Daños económicos por tipo de desastre (mundo)</h2></div>
+        <div class="impacto-card-heading"><h2 id="mundo">Daños económicos por tipo de desastre (mundo)</h2></div>
         <div class="impacto-card-body">
           <p>Desglose global por tipo de evento (inundaciones, tormentas, sequías, etc.). Fuente: Our World in Data (EM‑DAT).</p>
           <!-- OWID – Economic damage by natural disaster type (stacked) -->
@@ -63,7 +71,7 @@
       </section>
 
       <section class="card">
-        <div class="impacto-card-heading"><h2>Daños como % del PIB (países seleccionados)</h2></div>
+        <div class="impacto-card-heading"><h2 id="pib">Daños como % del PIB (países seleccionados)</h2></div>
         <div class="impacto-card-body">
           <p>Comparación temporal de los daños reportados como porcentaje del PIB. Cambia países con el selector del gráfico.</p>
           <!-- OWID – Damages as % of GDP (countries) -->
@@ -77,7 +85,7 @@
     </div>
 
     <section class="card">
-      <div class="impacto-card-heading"><h2>Cómo leer estos gráficos</h2></div>
+      <div class="impacto-card-heading"><h2 id="lectura">Cómo leer estos gráficos</h2></div>
       <div class="impacto-card-body">
         <ul class="small">
           <li><strong>Variabilidad anual alta:</strong> un año con eventos extremos puede dominar la serie. Prioriza medias móviles o tramos largos.</li>
@@ -89,11 +97,11 @@
     </section>
 
     <section class="card sources">
-      <div class="impacto-card-heading"><h2>Fuentes y enlaces (para ampliar)</h2></div>
+      <div class="impacto-card-heading"><h2 id="fuentes">Fuentes y enlaces (para ampliar)</h2></div>
       <div class="impacto-card-body">
         <ul>
           <li>EEA · <a href="https://www.eea.europa.eu/en/analysis/indicators/economic-losses-from-climate-related" target="_blank" rel="noopener">Indicador y análisis: pérdidas económicas por extremos climáticos en Europa</a></li>
-          <li>EEA Datahub · <a href="https://www.eea.europa.eu/en/datahub/datahubitem-view/77389680-ecd2-4f56-926f-8106061a5570" target="_blank" rel="noopener">Economic losses from climate-related extremes in Europe (dataset 1980–2023)</a></li>
+          <li>EEA Datahub · <a href="https://www.eea.europa.eu/en/datahub/datahubitem-view/77389680-ecd2-4f56-926f-8106061a5570" target="_blank" rel="noopener">Consultar y descargar los datos europeos de pérdidas económicas (1980–2024)</a></li>
           <li>Eurostat · <a href="https://ec.europa.eu/eurostat/databrowser/view/sdg_13_40/default/table" target="_blank" rel="noopener">SDG 13.40 Climate-related economic losses</a></li>
           <li>OWID · <a href="https://ourworldindata.org/natural-disasters" target="_blank" rel="noopener">Natural Disasters — metodología y datasets</a></li>
         </ul>
@@ -101,16 +109,22 @@
       </div>
     </section>
 
-    <nav class="impacto-pagination" aria-label="Paginación sección 2">
-      <div class="impacto-hero-nav">
-        <a href="pagina23.html">← 2.3 · Salud</a>
-        <a href="pagina25.html">2.5 · Impacto social y generacional →</a>
-      </div>
-    </nav>
-  </div></main>
 
-  <footer class="site-footer"><div class="container footer-inner"><p>
-      © 2025 · Datos y gráficos: EEA, Eurostat, Our World in Data · Licencias de datos según cada fuente.
-</p><p><a href="https://home.jumalenin.com/">Volver a Jumalenin</a></p></div></footer>
+  <p class="muted small">Datos y gráficos: EEA, Eurostat, Our World in Data · Licencias de datos según cada fuente.</p>
+    <nav class="nhma-recorrido" aria-labelledby="continua-explorando">
+      <h2 id="continua-explorando">Continúa explorando</h2>
+      <ul>
+        <li><a href="pagina23.html">Anterior: Salud humana</a></li>
+        <li><a href="pagina2.html">Volver a «¿Hace daño?»</a></li>
+        <li><a href="pagina25.html">Siguiente: <strong>«Impacto social y generacional»</strong></a></li>
+      </ul>
+    </nav>
+    </div></main>
+
+  <footer class="site-footer"><div class="container footer-inner">
+    <p>Proyecto: No Hay Marcha Atrás · <span class="footer-author">Autor: GMIM</span> · Licencia <a href="https://creativecommons.org/licenses/by/4.0/deed.es" rel="license noopener" target="_blank">CC BY 4.0</a></p>
+    <p>Contacto: <a href="mailto:info@jumalenin.com">info@jumalenin.com</a></p>
+    <p><a href="https://home.jumalenin.com/">Volver a Jumalenin</a></p>
+  </div></footer>
 </body>
 </html>
